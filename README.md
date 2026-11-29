@@ -1,14 +1,5 @@
-# LK ORDER v1.0.0 Local
+# LK ORDER v1.1.0 Local
 
-Prototipo React + Vite, sin Supabase. Node 22 recomendado.
+Node 22: npm install; npm run dev; npm test; npm run build.
 
-```sh
-npm install
-npm run dev
-npm test
-npm run build
-```
-
-Incluye menú, carrito, pedidos, estados, cocina/barra con estado compartido, caja con pagos simulados parciales, mesas, creación de productos y temas. Cinco modalidades seleccionables con motor común. Datos guardados en LocalStorage por navegador; no hay autenticación ni aislamiento real entre empresas.
-
-Pendiente: QR público, estados independientes por estación, cuentas grupales, subpedidos Food Court, funciones exclusivas por modalidad, integraciones, personal, seguridad, Supabase y despliegue. Las pruebas unitarias están escritas pero aún no verificadas en CI.
+Incluye catálogo editable, QR, carrito, notas, estaciones, pagos simulados, división equitativa, solicitudes de mesero, reportes JSON, temas y cinco modalidades con motor común. Food Court identifica comercios pero no liquida ni separa pedidos; Nightlife identifica zona y ronda; Hospitality y Express adaptan ubicación. QR abre el menú pero los pedidos se guardan únicamente en el navegador que los crea. No hay autenticación, sincronización ni pagos reales. No apto para producción. GitHub Pages requiere habilitar Actions como fuente de publicación.
