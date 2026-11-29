@@ -1,21 +1,14 @@
-# LK ORDER
+# LK ORDER v1.0.0 Local
 
-Estado: desarrollo inicial; no apto para producción.
+Prototipo React + Vite, sin Supabase. Node 22 recomendado.
 
-React + TypeScript + Vite; Supabase Auth, PostgreSQL, RLS y Realtime; Cloudflare Pages.
+```sh
+npm install
+npm run dev
+npm test
+npm run build
+```
 
-Modalidades: Restaurants, Nightlife, Food Court, Hospitality, Express. Motor común multiempresa.
+Incluye menú, carrito, pedidos, estados, cocina/barra con estado compartido, caja con pagos simulados parciales, mesas, creación de productos y temas. Cinco modalidades seleccionables con motor común. Datos guardados en LocalStorage por navegador; no hay autenticación ni aislamiento real entre empresas.
 
-## Entregables pendientes
-- [ ] Menú público QR y carrito
-- [ ] Pedidos y estaciones de preparación
-- [ ] Mesas, habitaciones, zonas y recogida
-- [ ] Caja, pagos parciales y división de cuentas
-- [ ] Roles, aislamiento multiempresa y auditoría
-- [ ] Food Court: subpedidos por comercio
-- [ ] Integraciones LK ONE, LK POS, LK LOYALTY y facturación
-- [ ] Temas claro/oscuro personalizables
-- [ ] Pruebas unitarias, integración, RLS y compilación
-- [ ] Despliegue y prueba de siete días
-
-No almacenar claves privadas en el repositorio. Valentina coordina configuración y validación de lanzamiento.
+Pendiente: QR público, estados independientes por estación, cuentas grupales, subpedidos Food Court, funciones exclusivas por modalidad, integraciones, personal, seguridad, Supabase y despliegue. Las pruebas unitarias están escritas pero aún no verificadas en CI.
