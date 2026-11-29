@@ -1,4 +1,4 @@
-# LK ORDER v1.2.0 Local
+# LK ORDER v1.3.0 Local
 
 Node 22: npm install; npm run dev; npm test; npm run build.
 
@@ -6,3 +6,6 @@ Incluye catálogo editable, QR, carrito, notas, estaciones, pagos simulados, div
 
 ## Operación avanzada
 Mapa de 20 ubicaciones, stock por producto, descuentos, directorio de personal y cálculo de división porcentual. Food Court crea pedidos separados por comercio con identificador de lote común. Roles informativos; no hay control de acceso. La división por producto muestra importes, no asignaciones individuales. No hay liquidación de comercios ni sincronización remota.
+
+## Multi-Service Experience
+Catálogos independientes por modalidad; seis comercios ficticios y 18 productos en Food Court, activación y filtros por comercio, pedidos separados por lote, métodos de entrega específicos y pantalla de recogida Express. Los catálogos anteriores permanecen en la clave local antigua; la nueva versión usa catálogos separados. Sin backend ni sincronización.
