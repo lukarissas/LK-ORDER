@@ -2,3 +2,7 @@
 .serviceHero{display:flex;align-items:center;gap:20px;padding:20px;border:1px solid;border-radius:22px;background:var(--card)}.serviceHero span{font-size:48px}.serviceHero h2,.serviceHero p{margin:5px 0}
 header h1 { display: flex; align-items: center; gap: 12px; }
 .lukaris-mark { border-radius: 24%; flex: 0 0 auto; }
+
+.merchant-form { align-items: end; margin-bottom: 18px; }
+.merchant-form label { display: grid; gap: 6px; }
+.merchant-actions { display: flex; flex-wrap: wrap; gap: 8px; }

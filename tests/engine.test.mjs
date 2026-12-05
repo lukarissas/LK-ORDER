@@ -27,3 +27,15 @@ test('cada modalidad tiene catálogo y los pedidos fuera de Food Court quedan ju
     assert.equal(result.groups[0].length, products.length);
   }
 });
+
+test('la plazoleta puede incorporar un comercio y rechaza nombres duplicados o reservados', async () => {
+  const { createMerchant } = await import('../src/engine.mjs');
+  const { merchants } = await import('../src/profiles.mjs');
+  const entry = createMerchant(merchants, '  Café   del Patio  ', ' Bebidas ');
+  assert.deepEqual(entry, ['Café del Patio', 'Bebidas', '🍽️']);
+  assert.throws(() => createMerchant([...merchants, entry], 'CAFÉ DEL PATIO', 'Bebidas'), /existe/);
+  assert.throws(() => createMerchant(merchants, 'Todos', 'Especialidades'), /reservado/);
+  const coffee = { id: 'coffee', merchant: entry[0], price: 5, stock: 1 };
+  assert.equal(prepareCheckout([{ id: coffee.id, qty: 1 }], [coffee], true, []).groups[0][0].merchant, entry[0]);
+  assert.throws(() => prepareCheckout([{ id: coffee.id, qty: 1 }], [coffee], true, [entry[0]]), /disponibilidad/);
+});

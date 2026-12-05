@@ -24,3 +24,16 @@ export function prepareCheckout(cart, products, foodCourt, closedMerchants) {
       : { ...product, stock: product.stock - quantities.get(product.id) }),
   };
 }
+
+export function createMerchant(merchants, rawName, rawCategory) {
+  const name = rawName.trim().replace(/\s+/g, ' ');
+  const category = rawCategory.trim();
+  if (!name || !category || name.length > 80 || category.length > 60) {
+    throw Error('Escribe un nombre y una categoría válidos.');
+  }
+  const key = name.toLocaleLowerCase('es');
+  if (['todos', 'principal'].includes(key) || merchants.some(([existing]) => existing.toLocaleLowerCase('es') === key)) {
+    throw Error('Ya existe un restaurante con ese nombre o el nombre está reservado.');
+  }
+  return [name, category, '🍽️'];
+}
