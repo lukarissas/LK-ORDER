@@ -1,11 +1,23 @@
 # LK ORDER v1.3.0 Local
 
-Node 22: npm install; npm run dev; npm test; npm run build.
+Node 22. Ejecuta `npm install`, `npm run dev`, `npm test` y `npm run build`.
 
-Incluye catálogo editable, QR, carrito, notas, estaciones, pagos simulados, división equitativa, solicitudes de mesero, reportes JSON, temas y cinco modalidades con motor común. Food Court identifica comercios pero no liquida ni separa pedidos; Nightlife identifica zona y ronda; Hospitality y Express adaptan ubicación. QR abre el menú pero los pedidos se guardan únicamente en el navegador que los crea. No hay autenticación, sincronización ni pagos reales. No apto para producción. GitHub Pages requiere habilitar Actions como fuente de publicación.
+La demo tiene catálogos independientes para Restaurante, Nightlife, Food Court,
+Hospitality y Express. El pedido incluye carrito, notas, estaciones, seguimiento
+de estado y pagos simulados. La operación avanzada incluye mapa de ubicaciones,
+stock, descuentos, directorio de personal y división de cuenta.
 
-## Operación avanzada
-Mapa de 20 ubicaciones, stock por producto, descuentos, directorio de personal y cálculo de división porcentual. Food Court crea pedidos separados por comercio con identificador de lote común. Roles informativos; no hay control de acceso. La división por producto muestra importes, no asignaciones individuales. No hay liquidación de comercios ni sincronización remota.
+## Food Court
 
-## Multi-Service Experience
-Catálogos independientes por modalidad; seis comercios ficticios y 18 productos en Food Court, activación y filtros por comercio, pedidos separados por lote, métodos de entrega específicos y pantalla de recogida Express. Los catálogos anteriores permanecen en la clave local antigua; la nueva versión usa catálogos separados. Sin backend ni sincronización.
+En **Restaurantes**, agrega o desactiva locales. **Agregar producto** abre el
+catálogo con el local seleccionado. Los seis restaurantes de ejemplo traen
+productos de prueba. El QR conserva la zona o mesa. Enviar un carrito con
+productos de varios locales crea un pedido por local con un lote compartido.
+Pedidos, estaciones y Caja se pueden filtrar por restaurante. Los locales
+desactivados desaparecen del menú y sus pedidos previos siguen disponibles.
+
+El catálogo y los pedidos viven en el almacenamiento del navegador. Puedes
+probar el flujo alternando entre el menú QR y la operación en el mismo
+navegador y origen. Distintos dispositivos necesitan sincronización remota
+para compartir catálogo, disponibilidad y pedidos. Los roles son informativos
+y los pagos se simulan.
